@@ -86,8 +86,8 @@
 .cal td {
   height: 7.15rem;
   padding: 0.3rem;
-  border: 1px solid var(--line);
-  background: #000;
+  border: 0;
+  background: transparent;
   vertical-align: top;
 }
 
@@ -126,8 +126,8 @@
   padding: 0.28rem 0.4rem;
   border: 0;
   border-radius: 3px;
-  background: #1a160c;
-  box-shadow: inset 2px 0 0 var(--c7);
+  background: transparent;
+  box-shadow: none;
   color: var(--text);
   font: inherit;
   font-size: 0.72rem;
@@ -139,13 +139,6 @@
 .ev-btn {
   display: block;
   width: 100%;
-}
-
-.ev-btn:hover,
-.event-row:hover,
-.ev-btn:focus-visible,
-.event-row:focus-visible {
-  background: #2a2414;
 }
 
 .cal-empty,
@@ -212,7 +205,7 @@
   align-items: center;
   justify-content: center;
   padding: 1.25rem;
-  background: rgba(11, 7, 16, 0.78);
+  background: var(--bg);
 }
 
 .event-card {
@@ -221,8 +214,8 @@
   max-height: min(88vh, 42rem);
   overflow: auto;
   padding: 1.45rem 1.35rem 1.5rem;
-  background: #120e18;
-  border: 1px solid var(--line);
+  background: transparent;
+  border: 0;
 }
 
 .event-close {
