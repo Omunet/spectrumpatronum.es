@@ -39,21 +39,13 @@
   width: 100%;
   aspect-ratio: 1 / 1;
   padding: 0.7rem 0.75rem 0.8rem;
-  background: #000;
+  background: transparent;
   color: inherit;
   text-decoration: none;
-  border: 1px solid rgba(243, 238, 230, 0.28);
-  border-radius: 2px;
-}
-
-a.project-tile:hover {
-  border-color: rgba(243, 238, 230, 0.62);
-  background: #070707;
+  border: 0;
 }
 
 .project-tile.is-placeholder {
-  border-style: dashed;
-  border-color: rgba(243, 238, 230, 0.28);
   cursor: default;
 }
 
